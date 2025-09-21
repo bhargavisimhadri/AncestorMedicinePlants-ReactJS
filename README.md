@@ -1,19 +1,16 @@
-# AncestorMedicinePlants-ReactJS
-Educational Focus:
+# Ancient Plants Medicine — React + Vite + Tailwind
 
-A React + Vite + Tailwind project for exploring and searching ancient medicinal plants.
-Designed for education and research on ethnobotanical knowledge.
+## Quickstart
 
-Technical Focus:
+```bash
+# 1) Unzip folder and open in VS Code
+# 2) Install dependencies
+npm install
 
-Modern React web app using Vite and Tailwind CSS for searching and displaying data on ancient medicine plants.
+# 3) Start dev server
+npm run dev
+```
 
-User Experience Focus:
+Then open the localhost URL shown in terminal.
 
-🌿 Discover and learn about ancient medicinal plants!
-Fast, interactive, and easy-to-edit React application.
-
-Customization/Contribution Focus:
-
-Easily add and search your own collection of ancient medicinal plants.
-Built with React, Vite, and Tailwind CSS.
+Edit `src/data/plants.json` to add your own plants.
